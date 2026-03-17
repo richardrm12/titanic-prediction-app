@@ -54,14 +54,4 @@ Estas variables se generan a partir del formulario y se codifican en la función
 - Las funciones auxiliares están organizadas en `src/` para mejorar mantenibilidad, reutilización y testabilidad.
 - Para garantizar reproducibilidad, se recomienda mantener consistencia entre el pipeline de entrenamiento y el pipeline de inferencia.
 
-## Flujo Sugerido de Git
-```bash
-git init
-git add .
-git commit -m "Initial commit"
-```
 
-Posteriormente, configure el repositorio remoto y publique la rama `main`.
-
-## Licencia
-Actualmente el proyecto no incluye archivo de licencia. Si planea distribución pública, añada un archivo `LICENSE` apropiado.
